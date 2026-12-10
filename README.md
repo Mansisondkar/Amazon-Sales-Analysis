@@ -41,11 +41,5 @@ Power BI, DAX, Power Query
 | `screenshots/` | Dashboard preview images |
 
 ## Dashboard Preview
-![Dashboard](screenshots/dashboard.png)
+<img width="972" height="546" alt="Dashboard" src="https://github.com/user-attachments/assets/1e2d645d-b7c3-4ab9-9e0a-bce7470c82c4" />
 
-## How to Use
-1. Download the `.pbix` file and open it in Power BI Desktop.
-2. Use the slicers on the left to filter by price, reviews, category or quarter.
-
-## Author
-Your Name | [LinkedIn](#) | [Portfolio](#)
