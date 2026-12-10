@@ -36,7 +36,6 @@ Power BI, DAX, Power Query
 ## Repository Contents
 | File | Description |
 |------|-------------|
-| `Amazon_Sales_Dashboard.pbix` | Power BI dashboard file |
 | `Amazon_Data` | Data File|
 | `Amazon_Sales_Analysis_Report.pdf` | Written analysis and recommendations |
 | `screenshots/` | Dashboard preview images |
